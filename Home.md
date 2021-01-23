@@ -1,4 +1,4 @@
-# **Welcome to the [ShortEverything](http://herokuapp.com/) github repo!**
+# **Welcome to the [TheBlockchainLord](http://herokuapp.com/) github repo!**
 
 
 [TheBlockchainLord](http://herokuapp.com/), a [Robinhood](https://www.goodreads.com/) inspired clone, an learning project that aims to mimic the behaviors of traditional exchanges
