@@ -1,7 +1,7 @@
 # **Welcome to the [TheBlockchainLord](http://herokuapp.com/) github repo!**
 
 
-[TheBlockchainLord](http://herokuapp.com/), a [Robinhood](https://www.goodreads.com/) inspired clone, a one week learning project that aims to mimic the behaviors of traditional exchanges
+[TheBlockchainLord](http://herokuapp.com/), a [Robinhood](https://www.goodreads.com/) inspired clone, a one week learning project that aims to mimic the behaviors of traditional exchanges featuring my crypto picks of 2021
 
 
 ## [Feature List](https://github.com/zduvall/GoodTrees/wiki/MVP-Feature-List)
