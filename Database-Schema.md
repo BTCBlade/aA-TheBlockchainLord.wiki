@@ -31,7 +31,7 @@ Schema for PostgreSQL using Sequelize ORM
 
 ### Model Associations:
 * Sequelize `Watchlist` `belongsTo` `models.User`
-* Sequelize `Watchlist` `hasMany` `models.Asset`
+* Sequelize `Watchlist` `belongsToMany` `models.Asset` `through` `WatchlistAssetsJoins`
 
 
 ## Portfolios
