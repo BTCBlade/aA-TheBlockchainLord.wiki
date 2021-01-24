@@ -56,7 +56,7 @@ Schema for PostgreSQL using Sequelize ORM
 | id             | int            | not null, primary key              |
 | symbol         | string         | not null, unique, 8 chars or less  |
 | fullName       | string         | not null, 64 chars or less         |
-| assetDetails   | string         | 5000 chars or less                 |
+| assetDetails   | json           |                                    |
 | assetCategories| array          |                                    |
 | backupUSDPrice | numeric(8,2)   |                                    |
 
