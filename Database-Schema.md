@@ -19,6 +19,7 @@ Schema for PostgreSQL using Sequelize ORM
 ### Other details
 * `hashedPassword` - type of STRING.BINARY in sequelize
 
+
 ## Watchlists
 
 | Attribute Name | Attribute Type |             Constraints            |
@@ -31,7 +32,9 @@ Schema for PostgreSQL using Sequelize ORM
 * Sequelize `Watchlist` `belongsTo` `models.User`
 * Sequelize `Watchlist` `hasMany` `models.Asset`
 
+
 ## Portfolios
+
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
@@ -43,7 +46,9 @@ Schema for PostgreSQL using Sequelize ORM
 * Sequelize `Portfolio` `belongsTo` `models.User`
 * Sequelize `Portfolio` `hasMany` `models.Asset`
 
+
 ## Assets
+
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
@@ -57,7 +62,9 @@ Schema for PostgreSQL using Sequelize ORM
 * Sequelize `Asset` belongsToMany `models.Portfolio`
 * Sequelize `Asset` belongsToMany `models.Watchlist`
 
+
 ## WatchlistAssetsJoins
+
 | Attribute Name | Attribute Type |             Constraints              |
 |:--------------:|:--------------:|:------------------------------------:|
 | id             | int            | not null, primary key                |
@@ -67,7 +74,9 @@ Schema for PostgreSQL using Sequelize ORM
 ### Model Associations:
 * This is the `Watchlist` - `Asset` joins table, associations are taken care of in those associations
 
+
 ## PortfolioAssetsJoins
+
 | Attribute Name | Attribute Type |             Constraints              |
 |:--------------:|:--------------:|:------------------------------------:|
 | id             | int            | not null, primary key                |
