@@ -25,7 +25,8 @@ Schema for PostgreSQL using Sequelize ORM
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
-| name           | string         | not null, unique, 64 chars or less |
+| name           | string         | not null, 64 chars or less                   |
+| description    | string         | 512 chars or less                  |
 | userId         | int            | not null, references Users table.  |
 
 ### Model Associations:
@@ -38,7 +39,8 @@ Schema for PostgreSQL using Sequelize ORM
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
-| name           | string         | not null, unique, 64 chars or less |
+| name           | string         | 64 chars or less                   |
+| description    | string         | 512 chars or less                  |
 | createdByUserId| int            | not null, references Users table.  |
 | followedByUsers| array          |                                    |
 
