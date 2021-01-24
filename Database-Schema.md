@@ -1,6 +1,6 @@
-Schema for PostgresQL using Sequelize ORM
+Schema for PostgreSQL using Sequelize ORM
 
-![TheBlockchainLord Database Schema](https://drive.google.com/file/d/1CuPziac89eSJqPJOcNjAFPQuso7JgyK7/view?usp=sharing)
+![TheBlockchainLord Database Schema](https://drive.google.com/file/d/1EeFKL4WP82bgMPLoX_fL1DrSpkBztrnB/view?usp=sharing)
 
 ## Users
 
@@ -25,4 +25,5 @@ Schema for PostgresQL using Sequelize ORM
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
 | name           | string         | not null, unique, 64 chars or less |
-| userId         | int            | not null, fo
+| userId         | int            | not null, references Users table.  |
+
