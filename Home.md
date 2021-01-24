@@ -3,15 +3,15 @@
 
 [TheBlockchainLord](http://herokuapp.com/), a [Robinhood](https://www.goodreads.com/) inspired clone, a one week learning project that aims to mimic the behaviors of traditional exchanges featuring my crypto picks of 2021
 
+## [Database Schema](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/Database-Schema)
+Schema of the PostgresQL database
 
-## [Feature List](https://github.com/zduvall/GoodTrees/wiki/MVP-Feature-List)
+## [MVP Feature List](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria](https://github.com/zduvall/GoodTrees/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Database Schema](https://github.com/zduvall/GoodTrees/wiki/Database-Schema)
-Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/zduvall/GoodTrees/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
