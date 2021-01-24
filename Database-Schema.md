@@ -32,7 +32,7 @@ Schema for PostgreSQL using Sequelize ORM
 ### Model Associations:
 * Sequelize `Watchlist` `belongsTo` `models.User`
 * Sequelize `Watchlist` `belongsToMany` `models.Asset` `through` `WatchlistAssetsJoins`
-
+* or Sequelize `Watchlist` `hasMany` `models.Asset`
 
 ## Portfolios
 
