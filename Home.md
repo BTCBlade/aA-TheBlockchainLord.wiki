@@ -1,7 +1,7 @@
-# **Welcome to the [TheBlockchainLord](http://herokuapp.com/) wiki!**
+# **Welcome to [TheBlockchainLord](http://herokuapp.com/) wiki!**
 
 
-[TheBlockchainLord](http://herokuapp.com/), a [Robinhood](https://www.goodreads.com/) inspired clone, a one week learning project that aims to mimic the behaviors of traditional exchanges featuring my crypto picks of 2021
+[TheBlockchainLord](http://herokuapp.com/), inspired by the fabled [Robinhood](https://www.goodreads.com/), a one week learning project that aims to mimic the behaviors of traditional exchanges featuring my crypto picks of 2021
 
 ## [Database Schema](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/Database-Schema)
 Schema of the PostgresQL database
