@@ -14,8 +14,8 @@ Schema for PostgreSQL using Sequelize ORM
 | updatedAt      | datetime       | not null                           |
 
 ### Model Associations:
-* Sequelize `User` `hasMany` `models.Watchlists`
-* Sequelize `User` `hasMany` `models.Portfolios`
+* Sequelize `User` `hasMany` `models.Watchlist`
+* Sequelize `User` `hasMany` `models.Portfolio`
 ### Other details
 * `hashedPassword` - type of STRING.BINARY in sequelize
 
