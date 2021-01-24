@@ -61,8 +61,8 @@ Schema for PostgreSQL using Sequelize ORM
 | backupUSDPrice | numeric(8,2)   |                                    |
 
 ### Model Associations: 
-* Sequelize `Asset` belongsToMany `models.Portfolio`
-* Sequelize `Asset` belongsToMany `models.Watchlist`
+* Sequelize `Asset` belongsToMany `models.Portfolio` `through` `PortfolioAssetsJoins`
+* Sequelize `Asset` belongsToMany `models.Watchlist` `through` `WatchlistAssetsJoins`
 
 
 ## WatchlistAssetsJoins
