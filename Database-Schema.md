@@ -1,6 +1,6 @@
 Schema for PostgreSQL using Sequelize ORM
 
-![](https://drive.google.com/file/d/1EeFKL4WP82bgMPLoX_fL1DrSpkBztrnB/view?usp=sharing)
+![TheBlockchainLord Database Schema](https://drive.google.com/file/d/1EeFKL4WP82bgMPLoX_fL1DrSpkBztrnB/view?usp=sharing)
 
 ## Users
 
