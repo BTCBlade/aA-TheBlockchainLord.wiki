@@ -2,22 +2,31 @@ TheBlockchainLord backend is implemented using Express API Routes. Our API has p
 
 API routes are not user-facing and should only be used by developers.
 
-# Portfolios
-Endpoint for retrieving user specific portfolio data:
+# Watchlists
+Endpoint for retrieving user specific Watchlist data:
 
-* [Retrieve Portfolio](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/API-Documentation#retrieve-portfolio):GET `/api/portfolios/:id`
-* [Update Portolio](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/API-Documentation#update-portfolio):PUT `/api/portfolios/:id`
+* [Retrieve Watchlist](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/API-Documentation#retrieve-watchlist):GET `/api/watchlists/:id`
+* [Add an asset to Watchlist](https://github.com/BTCBlade/aA-TheBlockchainLord/wiki/API-Documentation#add-an-asset):POST `/api/watchlists/:watchlistId/add-asset/`
+* [Remove an asset from Watchlist](
 
-## Retrieve Portfolio
-Gets all the assets, stocks, crypto associated with a user's portfolio
+## Retrieve Watchlist
+Gets all the assets, stocks, crypto associated with a user's watchlist
 |  Parameter  |   Type  |              Description              |              Notes             |
 |:-----------:|:-------:|:-------------------------------------:|:------------------------------:|
-| portfolioId | int     | id of user the portfolio belongs to   | userId on redux store.session  |
+| watchlistId | int     | id of user the watchlist belongs to   | userId on redux store.session  |
 
-## Update Portfolio
-Updates the assets belonging to a user's portfolio
+## Add an asset
+Updates the assets belonging to a user's watchlist
 |  Parameter  |   Type  |              Description              |              Notes             |
 |:-----------:|:-------:|:-------------------------------------:|:------------------------------:|
-| portfolioId | int     | id of user the portfolio belongs to   | userId on redux store.session  |
-* updates the PortfolioAssetsJoins table, finds all entries `where` `portfolioId`, and then compares with controlled display
+| watchlistId | int     | primary key id of watchlist           | store.loading.watchlistId      |
+| assetId     | int     | primary key id of asset               | passed in from component       |
+* updates the WatchlistAssetsJoins table, finds all entries `where` `watchlistId` `assetId` using findOrCreate(), and then update redux store variable `watchlist`
 
+## Remove an asset
+Updates the assets belonging to a user's watchlist
+|  Parameter  |   Type  |              Description              |              Notes             |
+|:-----------:|:-------:|:-------------------------------------:|:------------------------------:|
+| watchlistId | int     | primary key id of watchlist           | store.loading.watchlistId      |
+| assetId     | int     | primary key id of asset               | passed in from component       |
+* finds in WatchlistAssetsJoins table `where` `watchlistId` `assetId` using destroy(), and then update the redux store if a table entry is removed
