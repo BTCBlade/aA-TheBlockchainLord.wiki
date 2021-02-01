@@ -2,11 +2,11 @@
 * XSRF-Token with CSURF 
 * Session based login token implemented via JSON Web Token
 * Multiple layers of input data validations
-# 2. Dashboard + Portfolio
+# 2. Dashboard 
 * Personalized logged-in dashboard
-* Modal portfolio 
 # 3. Asset Detail
 # 4. Watchlist
-# 5. Asset Search
+# 5. Portfolio
+# 6. Asset Search
 
-# 6. Metamask integration **StretchGoal**
+# 7. Metamask integration **StretchGoal**
